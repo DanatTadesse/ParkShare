@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f5f5;
+    color: #222;
+    line-height: 1.7;
+}
+
+
+nav {
+    background-color: #111;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e63946;
+}
+
+
+
+header {
+    background: linear-gradient(135deg, #111, #292929);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+    border-bottom: 5px solid #e63946;
+}
+
+header h1 {
+    font-size: 52px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 19px;
+    color: #ddd;
+}
+
+
+
+main {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 0 25px;
+}
+
+section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    border-left: 4px solid #e63946;
+}
+
+section h2 {
+    color: #111;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+section h3 {
+    color: #e63946;
+    margin-top: 20px;
+}
+
+section p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+section ul,
+section ol {
+    padding-left: 25px;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+
+section img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px 0;
+    border-radius: 10px;
+}
+
+
+
+section a {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+section a:hover {
+    background-color: #b91f2b;
+    transform: translateY(-2px);
+}
+
+
+
+footer {
+    background-color: #111;
+    color: #ccc;
+    text-align: center;
+    padding: 35px 20px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin: 8px 0;
+}
+
+footer a {
+    color: #e63946;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+
+@media (max-width: 650px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 15px 22px;
+        padding: 18px;
+    }
+
+    header {
+        padding: 65px 20px;
+    }
+
+    header h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 22px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+}

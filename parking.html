@@ -5,166 +5,202 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ParkShare - Find Parking</title>
+    <link rel="stylesheet" href="style.css">
 </head>
- <nav>
-        <a href="index.html">Home</a> |
-        <a href="parking.html">Find Parking</a> |
-        <a href="about.html">About Us</a> |
-        <a href="contact.html">Contact</a>
-    </nav>
 
 <body>
 
-    <header>
-        <h1>Find Parking</h1>
-        <p>Choose a convenient parking space for your vehicle.</p>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Park<span>Share</span></a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="parking.html" class="active">Find Parking</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <p class="eyebrow">PARKSHARE / PARKING</p>
+        <h1>Find Your Perfect <span>Parking Space.</span></h1>
+        <p>Discover convenient and affordable parking spaces around Addis Ababa.</p>
     </header>
-    <hr>
 
-    <main>
-        <section>
-            <h2>Available Parking Spaces</h2>
-            <p>
-                The following are sample parking listings created
-                for the ParkShare student project.
-            </p>
+    <main class="parking-page">
 
-            <table border="1">
-                <caption>Sample Parking Spaces and Prices</caption>
-                <thead>
-                    <tr>
-                        <th>Parking ID</th>
-                        <th>Location</th>
-                        <th>Vehicle Type</th>
-                        <th>Price per Hour</th>
-                        <th>Availability
-                        <th>vip service</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>PS001</td>
-                        <td>Bole</td>
-                        <td>Car</td>
-                        <td>50 ETB</td>
-                        <td>Available
-                            <td >100</td>
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>PS002</td>
-                        <td>Kazanchis</td>
-                        <td>Car</td>
-                        <td>40 ETB</td>
-                        <td>Available
-                            <td>150
-                        </td>
-                    </tr>
-                    <tr>
-                        <td>PS003</td>
-                        <td>Piassa</td>
-                        <td>Motorcycle</td>
-                        <td>20 ETB</td>
-                        <td>Available
-                            <td>125
-                        </td>
-                    </tr>
-                     <tr>
-                        <td>PS003</td>
-                        <td>Atlas</td>
-                        <td>Motorcycle</td>
-                        <td>70 ETB</td>
-                        <td>Available
-                            <td>130
-                        </td>
-                    </tr>
-                </tbody>
-            </table>
+        <section class="parking-section">
+            <div class="section-heading">
+                <p class="eyebrow">AVAILABLE SPACES</p>
+                <h2>Explore Parking Locations</h2>
+                <p>Choose a location that works best for your journey.</p>
+            </div>
+
+            <div class="table-container">
+                <table class="parking-table">
+                    <caption>Sample Parking Spaces and Prices</caption>
+                    <thead>
+                        <tr>
+                            <th>Parking ID</th>
+                            <th>Location</th>
+                            <th>Vehicle</th>
+                            <th>Price / Hour</th>
+                            <th>Availability</th>
+                            <th>VIP Service</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>PS001</td>
+                            <td>Bole</td>
+                            <td>Car</td>
+                            <td>50 ETB</td>
+                            <td><span class="available">Available</span></td>
+                            <td>100 ETB</td>
+                        </tr>
+
+                        <tr>
+                            <td>PS002</td>
+                            <td>Kazanchis</td>
+                            <td>Car</td>
+                            <td>40 ETB</td>
+                            <td><span class="available">Available</span></td>
+                            <td>150 ETB</td>
+                        </tr>
+
+                        <tr>
+                            <td>PS003</td>
+                            <td>Piassa</td>
+                            <td>Motorcycle</td>
+                            <td>20 ETB</td>
+                            <td><span class="available">Available</span></td>
+                            <td>125 ETB</td>
+                        </tr>
+
+                        <tr>
+                            <td>PS004</td>
+                            <td>Atlas</td>
+                            <td>Motorcycle</td>
+                            <td>70 ETB</td>
+                            <td><span class="available">Available</span></td>
+                            <td>130 ETB</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
         </section>
 
-        <section>
-            <h2>Request a Parking Reservation</h2>
-            <p>
-                Complete this form to request a parking space.
-                These are demonstration listings, not confirmed bookings.
-            </p>
-
-            <form action="#" method="get">
+        <section class="reservation-section">
+            <div class="reservation-info">
+                <p class="eyebrow">BOOK YOUR SPACE</p>
+                <h2>Request a Parking Reservation</h2>
                 <p>
-                    <label for="fullname">Full Name:</label><br>
+                    Found a convenient location? Complete the form
+                    to request your parking space.
+                </p>
+
+                <div class="reservation-note">
+                    <strong>Important</strong>
+                    <p>
+                        These are demonstration listings.
+                        Submitting this form does not confirm a booking.
+                    </p>
+                </div>
+            </div>
+
+            <form class="reservation-form" action="#" method="get">
+
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
                     <input type="text" id="fullname"
-                           name="fullname" required>
-                </p>
+                           name="fullname" placeholder="Enter your full name" required>
+                </div>
 
-                <p>
-                    <label for="email">Email Address:</label><br>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
                     <input type="email" id="email"
-                           name="email" required>
-                </p>
+                           name="email" placeholder="Enter your email" required>
+                </div>
 
-                <p>
-                    <label for="phone">Phone Number:</label><br>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
                     <input type="tel" id="phone" name="phone"
-                           required>
-                </p>
+                           placeholder="Enter your phone number" required>
+                </div>
 
-                <p>
-                    <label for="location">Choose Location:</label><br>
+                <div class="form-group">
+                    <label for="location">Choose Location</label>
                     <select id="location" name="location" required>
                         <option value="">Select a location</option>
                         <option value="Bole">Bole</option>
                         <option value="Kazanchis">Kazanchis</option>
                         <option value="Piassa">Piassa</option>
+                        <option value="Atlas">Atlas</option>
                     </select>
-                </p>
+                </div>
 
-                <p>
-                    <label for="date">Reservation Date:</label><br>
-                    <input type="date" id="date"
-                           name="date" required>
-    
-                        </p>
+                <div class="form-group">
+                    <label for="date">Reservation Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
 
-                <p>
-                    <label for="vehicle">Vehicle Type:</label><br>
+                <div class="form-group">
+                    <label for="vehicle">Vehicle Type</label>
                     <select id="vehicle" name="vehicle" required>
                         <option value="">Select vehicle type</option>
                         <option value="Car">Car</option>
                         <option value="Motorcycle">Motorcycle</option>
                     </select>
-                </p>
+                </div>
 
-                <p>
-                    <label for="message">Additional Information:</label><br>
+                <div class="form-group full-width">
+                    <label for="message">Additional Information</label>
                     <textarea id="message" name="message"
-                              rows="4" cols="30"></textarea>
-                </p>
+                              rows="4" placeholder="Any special requests?"></textarea>
+                </div>
 
-                <button type="submit">Submit Reservation Request</button>
+                <button type="submit" class="primary-btn">
+                    Submit Reservation Request
+                </button>
+
             </form>
         </section>
 
-        <section>
-            <h2>Important Information</h2>
+        <section class="important-section">
+            <h2>Before You Reserve</h2>
             <ul>
-                <li>Check the location before requesting a reservation.</li>
-                <li>Prices shown are sample project prices.</li>
+                <li>Check the parking location before requesting a reservation.</li>
+                <li>All prices shown are sample project prices.</li>
                 <li>A submitted form is not a confirmed reservation.</li>
             </ul>
         </section>
+
     </main>
 
-    <hr>
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h2>Park<span>Share</span></h2>
+                <p>Smart Parking Solutions.</p>
+            </div>
 
-    <footer>
-        <p>ParkShare - Smart Parking Solutions</p>
-        <p><a href="mailto:info@parkshare.example">Email ParkShare</a></p>
-        <p><a href="index.html">Return to Home</a></p>
-        <p>Copyright &copy; 2026 ParkShare.</p>
+            <div>
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="parking.html">Find Parking</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <a href="mailto:info@parkshare.example">Email ParkShare</a>
+            </div>
+        </div>
+
+        <p class="copyright">Copyright &copy; 2026 ParkShare. All rights reserved.</p>
     </footer>
 
 </body>
 </html>
-
-
-

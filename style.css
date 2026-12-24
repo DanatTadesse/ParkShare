@@ -1,10 +1,7 @@
 
-/* =================================
-   PARKSHARE - MAIN CSS
-   Black, White and Red Design
-================================= */
 
-/* CSS VARIABLES */
+
+
 
 :root {
     --black: #080808;
@@ -14,7 +11,7 @@
     --text: #333333;
 }
 
-/* GENERAL STYLING */
+
 
 * {
     box-sizing: border-box;
@@ -33,9 +30,7 @@ a {
     color: inherit;
 }
 
-/* =================================
-   NAVIGATION
-================================= */
+
 
 .navbar {
     background-color: var(--black);
@@ -78,9 +73,7 @@ a {
     color: var(--red);
 }
 
-/* =================================
-   HOMEPAGE HERO
-================================= */
+
 
 .hero {
     min-height: 490px;
@@ -197,9 +190,7 @@ a {
     letter-spacing: 2px;
 }
 
-/* =================================
-   HOMEPAGE CONTENT
-================================= */
+
 
 main {
     width: 85%;
@@ -248,7 +239,7 @@ main {
     border-radius: 8px;
 }
 
-/* FEATURE CARDS */
+
 
 .features {
     display: grid;
@@ -294,9 +285,7 @@ main {
     font-weight: bold;
 }
 
-/* =================================
-   PAGE HEADERS
-================================= */
+
 
 .page-header {
     background-color: var(--black);
@@ -322,9 +311,7 @@ main {
     color: var(--red);
 }
 
-/* =================================
-   PARKING PAGE
-================================= */
+
 
 .parking-page {
     background-color: var(--grey);
@@ -351,7 +338,7 @@ main {
     color: #666666;
 }
 
-/* PARKING TABLE */
+
 
 .table-container {
     background-color: var(--white);
@@ -395,7 +382,7 @@ main {
     font-weight: bold;
 }
 
-/* GOOGLE MAP */
+
 
 .map-section {
     max-width: 1200px;
@@ -414,7 +401,7 @@ main {
     border: 0;
 }
 
-/* MAP LOCATION LINKS */
+
 
 .map-locations {
     display: grid;
@@ -436,7 +423,7 @@ main {
     background-color: var(--red);
 }
 
-/* RESERVATION SECTION */
+
 
 .reservation-section {
     max-width: 1200px;
@@ -464,7 +451,7 @@ main {
     color: var(--red);
 }
 
-/* RESERVATION FORM */
+
 
 .reservation-form {
     display: grid;
@@ -519,7 +506,7 @@ main {
     background-color: #991b1b;
 }
 
-/* IMPORTANT INFORMATION */
+
 
 .important-section {
     max-width: 1200px;
@@ -537,9 +524,7 @@ main {
     margin: 10px 0;
 }
 
-/* =================================
-   ABOUT PAGE
-================================= */
+
 
 .about-page {
     background-color: var(--grey);
@@ -589,7 +574,7 @@ main {
     margin-top: 12px;
 }
 
-/* MISSION AND VISION */
+
 
 .mission-vision {
     max-width: 1200px;
@@ -615,7 +600,7 @@ main {
     color: #666666;
 }
 
-/* OBJECTIVES */
+
 
 .objectives-section,
 .benefits-section {
@@ -648,7 +633,7 @@ main {
     color: #444444;
 }
 
-/* BENEFITS */
+
 
 .benefits-grid {
     display: grid;
@@ -688,7 +673,7 @@ main {
     margin: 12px 0;
 }
 
-/* ABOUT PAGE BUTTON SECTION */
+
 
 .about-cta {
     max-width: 1200px;
@@ -710,9 +695,7 @@ main {
     margin-bottom: 20px;
 }
 
-/* =================================
-   FOOTER
-================================= */
+
 
 .footer {
     background-color: var(--black);
@@ -720,7 +703,7 @@ main {
     padding: 30px 7%;
 }
 
-/* Homepage footer */
+
 
 .footer-item {
     display: flex;
@@ -744,7 +727,7 @@ main {
     font-size: 12px;
 }
 
-/* Other pages footer */
+
 
 .footer-content {
     display: grid;
@@ -784,9 +767,7 @@ main {
     font-size: 12px;
 }
 
-/* =================================
-   RESPONSIVE DESIGN
-================================= */
+
 
 @media screen and (max-width: 900px) {
 
@@ -812,7 +793,7 @@ main {
 
 }
 
-/* MOBILE SCREEN */
+
 
 @media screen and (max-width: 600px) {
 
