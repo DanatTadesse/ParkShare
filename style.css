@@ -1,8 +1,5 @@
 
 
-
-
-
 :root {
     --black: #080808;
     --red: #c62828;
@@ -72,7 +69,6 @@ a {
 .nav-links a.active {
     color: var(--red);
 }
-
 
 
 .hero {
@@ -210,6 +206,16 @@ main {
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
+.welcome-copy {
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)),
+        url("images/parking-garage.webp");
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    padding: 25px;
+}
+
 .welcome-copy h2 {
     font-size: 32px;
     margin: 10px 0;
@@ -240,12 +246,8 @@ main {
 }
 
 
-
 .features {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 15px;
-    margin-top: 20px;
+    display: none;
 }
 
 .feature-card {
@@ -402,7 +404,6 @@ main {
 }
 
 
-
 .map-locations {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
@@ -507,7 +508,6 @@ main {
 }
 
 
-
 .important-section {
     max-width: 1200px;
     margin: 0 auto;
@@ -575,7 +575,6 @@ main {
 }
 
 
-
 .mission-vision {
     max-width: 1200px;
     margin: 0 auto 70px;
@@ -599,8 +598,6 @@ main {
 .about-card p {
     color: #666666;
 }
-
-
 
 .objectives-section,
 .benefits-section {
@@ -674,7 +671,6 @@ main {
 }
 
 
-
 .about-cta {
     max-width: 1200px;
     margin: 0 auto;
@@ -698,9 +694,7 @@ main {
 
 
 .footer {
-    background-color: var(--black);
-    color: var(--white);
-    padding: 30px 7%;
+    display: none;
 }
 
 
