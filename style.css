@@ -203,7 +203,6 @@ main {
     padding: 30px;
     border-left: 5px solid var(--red);
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .welcome-copy {
@@ -257,7 +256,6 @@ main {
     gap: 15px;
     padding: 18px;
     border-radius: 8px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
     transition: background-color 0.3s;
 }
 
@@ -345,7 +343,6 @@ main {
 .table-container {
     background-color: var(--white);
     overflow-x: auto;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
 }
 
 .parking-table {
@@ -434,7 +431,6 @@ main {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
     gap: 35px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
 }
 
 .reservation-info p {
@@ -587,7 +583,6 @@ main {
     background-color: var(--white);
     padding: 35px;
     border-top: 4px solid var(--red);
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
 }
 
 .about-card h2 {
@@ -642,7 +637,6 @@ main {
 .benefit-card {
     background-color: var(--white);
     padding: 30px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
 }
 
 .benefit-icon {
@@ -873,4 +867,10 @@ main {
         grid-template-columns: 1fr;
     }
 
+}
+
+
+.welcome-card,
+.features {
+    display: none;
 }
